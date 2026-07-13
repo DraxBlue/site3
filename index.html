@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FLOWX — автоматизация заявок для интернет-магазинов</title>
+<meta name="description" content="FLOWX — инфраструктура автоматизации для интернет-магазинов. Заявки с сайта, соцсетей и маркетплейсов автоматически попадают в CRM и Telegram — без потерь и ручной сверки.">
+<meta property="og:title" content="FLOWX — автоматизация заявок">
+<meta property="og:description" content="Ни одной потерянной заявки. Все каналы — в одном потоке.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo"><span class="mark">FX</span>FLOWX</a>
+    <nav class="nav-links">
+      <a href="#flow">Как это работает</a>
+      <a href="#integrations">Интеграции</a>
+      <a href="#case">Кейс</a>
+      <a href="#pricing">CTA</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#cta" class="btn btn-fill">Подключить <span class="arr">→</span></a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="drawer" id="drawer">
+  <a href="#flow" data-dl>Как это работает</a>
+  <a href="#integrations" data-dl>Интеграции</a>
+  <a href="#case" data-dl>Кейс</a>
+  <a href="#cta" data-dl>Подключить</a>
+</nav>
+
+<main id="top">
+
+<!-- ============ HERO + FLOW DIAGRAM ============ -->
+<section class="hero" id="flow">
+  <div class="wrap">
+    <div class="hero-top rv">
+      <span class="tag">// automation infrastructure</span>
+    </div>
+    <h1 class="rv rv-2">Ни одной <span class="text-grad">потерянной заявки</span>.<br>Ни одной ручной сверки.</h1>
+    <p class="lead rv rv-3">FLOWX собирает заявки с сайта, соцсетей и маркетплейсов в единый поток и раскладывает по CRM и Telegram — автоматически, за секунды.</p>
+    <div class="hero-cta rv rv-3">
+      <a href="#cta" class="btn btn-fill">Подключить автоматизацию <span class="arr">→</span></a>
+      <a href="#integrations" class="btn btn-line">Все интеграции</a>
+    </div>
+    <p class="hero-note rv rv-4">// работает на n8n · без ограничений по каналам · подключение за 1 день</p>
+
+    <!-- live flow diagram -->
+    <div class="flow-wrap rv rv-4">
+      <div class="glow"></div>
+      <div class="flow-bar">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <span class="status">live pipeline</span>
+      </div>
+
+      <svg class="flow-svg" viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#4bf0ff"/>
+            <stop offset="100%" stop-color="#4d7fff"/>
+          </linearGradient>
+        </defs>
+
+        <!-- static paths -->
+        <path class="flow-path" d="M110,40 C260,40 260,130 420,130" />
+        <path class="flow-path" d="M110,130 L420,130" />
+        <path class="flow-path" d="M110,220 C260,220 260,130 420,130" />
+        <path class="flow-path" d="M480,130 C620,130 620,60 770,60" />
+        <path class="flow-path" d="M480,130 C620,130 620,200 770,200" />
+
+        <!-- animated pulses (same paths, offset animated via JS/CSS) -->
+        <path class="flow-pulse p1" d="M110,40 C260,40 260,130 420,130" />
+        <path class="flow-pulse p2" d="M110,130 L420,130" />
+        <path class="flow-pulse p3" d="M110,220 C260,220 260,130 420,130" />
+        <path class="flow-pulse p4" d="M480,130 C620,130 620,60 770,60" />
+        <path class="flow-pulse p5" d="M480,130 C620,130 620,200 770,200" />
+
+        <!-- source nodes -->
+        <g>
+          <rect class="flow-node" x="14" y="18" width="96" height="44" rx="10"/>
+          <text class="flow-label strong" x="62" y="36" text-anchor="middle">🌐 Сайт</text>
+          <text class="flow-label" x="62" y="52" text-anchor="middle" fill-opacity="0.6">форма</text>
+        </g>
+        <g>
+          <rect class="flow-node" x="14" y="108" width="96" height="44" rx="10"/>
+          <text class="flow-label strong" x="62" y="126" text-anchor="middle">📸 Instagram</text>
+          <text class="flow-label" x="62" y="142" text-anchor="middle" fill-opacity="0.6">директ</text>
+        </g>
+        <g>
+          <rect class="flow-node" x="14" y="198" width="96" height="44" rx="10"/>
+          <text class="flow-label strong" x="62" y="216" text-anchor="middle">🛒 Маркетплейс</text>
+          <text class="flow-label" x="62" y="232" text-anchor="middle" fill-opacity="0.6">заказы</text>
+        </g>
+
+        <!-- center automation node -->
+        <g>
+          <rect class="flow-node active" x="422" y="94" width="76" height="72" rx="14"/>
+          <text class="flow-label strong" x="460" y="126" text-anchor="middle" font-size="12">FLOWX</text>
+          <text class="flow-label" x="460" y="142" text-anchor="middle" fill-opacity="0.6" font-size="9">engine</text>
+        </g>
+
+        <!-- destination nodes -->
+        <g>
+          <rect class="flow-node" x="772" y="38" width="114" height="44" rx="10"/>
+          <text class="flow-label strong" x="829" y="56" text-anchor="middle">📇 CRM</text>
+          <text class="flow-label" x="829" y="72" text-anchor="middle" fill-opacity="0.6">карточка клиента</text>
+        </g>
+        <g>
+          <rect class="flow-node" x="772" y="178" width="114" height="44" rx="10"/>
+          <text class="flow-label strong" x="829" y="196" text-anchor="middle">✈️ Telegram</text>
+          <text class="flow-label" x="829" y="212" text-anchor="middle" fill-opacity="0.6">группа отдела</text>
+        </g>
+      </svg>
+
+      <div class="flow-log" id="flowLog"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee"><div class="marquee-track">
+  <span>0 ПОТЕРЯННЫХ ЗАЯВОК</span><span>ПОДКЛЮЧЕНИЕ ЗА 1 ДЕНЬ</span><span>ЛЮБЫЕ КАНАЛЫ</span><span>РАБОТАЕТ 24/7</span>
+  <span>0 ПОТЕРЯННЫХ ЗАЯВОК</span><span>ПОДКЛЮЧЕНИЕ ЗА 1 ДЕНЬ</span><span>ЛЮБЫЕ КАНАЛЫ</span><span>РАБОТАЕТ 24/7</span>
+</div></div>
+
+<!-- ============ STATS ============ -->
+<section class="section" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat rv"><div class="n">0<span class="u">%</span></div><div class="t">потерянных заявок</div></div>
+      <div class="stat rv rv-2"><div class="n">&lt;1<span class="u">сек</span></div><div class="t">на обработку</div></div>
+      <div class="stat rv rv-3"><div class="n"><span data-count="14">0</span></div><div class="t">готовых интеграций</div></div>
+      <div class="stat rv rv-4"><div class="n">24<span class="u">/7</span></div><div class="t">без выходных</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag gray">Процесс</span>
+      <h2>Как заявка проходит путь</h2>
+      <p>От клика клиента до карточки в CRM — четыре шага, которые происходят автоматически.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="idx">01 · trigger</div><h3>Заявка приходит</h3><p>С сайта, из Instagram, WhatsApp или маркетплейса — с любого канала, который вы подключите.</p></div>
+      <div class="step rv rv-2"><div class="idx">02 · parse</div><h3>Данные разбираются</h3><p>Автоматизация вытаскивает имя, телефон, товар и источник — без ручного ввода.</p></div>
+      <div class="step rv rv-3"><div class="idx">03 · route</div><h3>Заявка маршрутизируется</h3><p>Попадает в нужную воронку CRM и дублируется в Telegram-группу ответственного отдела.</p></div>
+      <div class="step rv rv-4"><div class="idx">04 · notify</div><h3>Команда уведомлена</h3><p>Менеджер получает уведомление и берёт заявку в работу — обычно быстрее минуты.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="feat-split">
+      <div class="feat-card rv"><div class="ic">🧩</div><h3>Любые источники</h3><p>Сайт, соцсети, мессенджеры, маркетплейсы, звонки — всё сводится в один поток без ручной выгрузки.</p></div>
+      <div class="feat-card rv rv-2"><div class="ic">🛡️</div><h3>Ничего не теряется</h3><p>Каждая заявка логируется и дублируется минимум в два места — сайт больше не «съедает» лиды.</p></div>
+      <div class="feat-card rv rv-3"><div class="ic">⚙️</div><h3>Гибкие правила</h3><p>Маршрутизация по товару, региону или сумме заказа — логика настраивается под ваши процессы.</p></div>
+      <div class="feat-card rv rv-4"><div class="ic">📊</div><h3>Видно всё</h3><p>Лог обработки в реальном времени: откуда пришла заявка, куда ушла и за сколько.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTEGRATIONS ============ -->
+<section class="section" id="integrations" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag gray">Интеграции</span>
+      <h2>Подключается к тому, чем вы уже пользуетесь</h2>
+    </div>
+    <div class="int-grid">
+      <div class="int rv"><span class="ic">✈️</span><div><div class="nm">Telegram</div><div class="sub">боты и группы</div></div></div>
+      <div class="int rv rv-2"><span class="ic">📇</span><div><div class="nm">amoCRM</div><div class="sub">сделки и карточки</div></div></div>
+      <div class="int rv rv-3"><span class="ic">🧱</span><div><div class="nm">Bitrix24</div><div class="sub">лиды и задачи</div></div></div>
+      <div class="int rv rv-4"><span class="ic">📈</span><div><div class="nm">Google Sheets</div><div class="sub">таблицы и отчёты</div></div></div>
+      <div class="int rv"><span class="ic">💬</span><div><div class="nm">WhatsApp</div><div class="sub">чаты и заказы</div></div></div>
+      <div class="int rv rv-2"><span class="ic">📸</span><div><div class="nm">Instagram</div><div class="sub">директ и комментарии</div></div></div>
+      <div class="int rv rv-3"><span class="ic">🛒</span><div><div class="nm">Маркетплейсы</div><div class="sub">Wildberries, Ozon</div></div></div>
+      <div class="int rv rv-4"><span class="ic">🔌</span><div><div class="nm">n8n / Webhooks</div><div class="sub">свои сценарии</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASE ============ -->
+<section class="section" id="case" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag gray">Кейс</span>
+      <h2>Интернет-магазин обуви: 3 канала → 1 поток</h2>
+      <p>Заявки приходили с сайта, из Instagram и с маркетплейса — вручную сводились в таблицу раз в день.</p>
+    </div>
+    <div class="case-box rv">
+      <div class="before">
+        <div class="lbl">// до FLOWX</div>
+        <ul>
+          <li>Заявки терялись между каналами</li>
+          <li>Ручная сверка раз в день</li>
+          <li>Менеджер узнавал о заказе с опозданием</li>
+          <li>~6 часов в неделю на сведение данных</li>
+        </ul>
+      </div>
+      <div class="after">
+        <div class="lbl">// после FLOWX</div>
+        <ul>
+          <li>Все заявки в единой CRM в реальном времени</li>
+          <li>Мгновенное уведомление в Telegram</li>
+          <li>0 потерянных заявок за 3 месяца</li>
+          <li>Экономия ~6 часов в неделю</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section" id="cta" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-box rv">
+      <div class="glow"></div>
+      <h2>Готовы <span class="text-grad">остановить утечку заявок</span>?</h2>
+      <p>Подключение занимает один день. Дальше — заявки сами находят своё место.</p>
+      <div class="cta-actions">
+        <a href="#top" class="btn btn-fill">Подключить FLOWX <span class="arr">→</span></a>
+        <a href="#integrations" class="btn btn-line">Посмотреть интеграции</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo"><span class="mark">FX</span>FLOWX</a>
+        <p>Инфраструктура автоматизации для интернет-магазинов. Заявки — в один поток, без потерь.</p>
+      </div>
+      <div><h4>Продукт</h4><ul><li><a href="#flow">Как это работает</a></li><li><a href="#integrations">Интеграции</a></li><li><a href="#case">Кейс</a></li></ul></div>
+      <div><h4>Компания</h4><ul><li><a href="#">О нас</a></li><li><a href="#">Документация</a></li><li><a href="#cta">Подключить</a></li></ul></div>
+      <div><h4>Контакты</h4><ul><li><a href="#">Telegram</a></li><li><a href="#">hello@flowx.dev</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> FLOWX — демо-проект для портфолио</span>
+      <span>Сделано вручную · HTML · CSS · JS</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
